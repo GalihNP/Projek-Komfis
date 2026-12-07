@@ -1,4 +1,4 @@
-# Chapter 12: Room Hunt (TPS/FPS)
+# The maze: Room Hunt (FPS/TPS)
 
 ## Kontrol
 | Input | Aksi |
@@ -8,7 +8,7 @@
 | Klik kiri (tahan) | Tembak |
 | Space | Lompat |
 | Shift | Sprint |
-| **V** atau F5 | Ganti kamera Third Person ⇄ First Person |
+| **V** atau F5 | Ganti kamera First Person ⇄ Third Person (default: First Person) |
 | Esc | Pause |
 | R / Enter | Main lagi (di layar akhir misi) |
 
@@ -17,6 +17,12 @@ Cari dan bunuh semua musuh (kucing merah) yang tersebar di 6 ruangan.
 Membersihkan satu ruangan memberi +25 HP. Radar di kiri atas menunjukkan musuh dalam jarak dekat.
 Musuh berpatroli di ruangannya, mengejar dan menembak saat melihat kamu,
 dan membangunkan musuh lain di ruangan yang sama.
+
+## Kamera dan suara
+- Game selalu dimulai dalam **First Person**. Tekan V / F5 untuk pindah ke Third Person.
+  Saat kamu mati, kamera otomatis pindah ke Third Person.
+- **Musik latar dimatikan.** Efek suara tetap aktif.
+- Suara musuh mati sekarang memakai suara tembakan (`event:/Shot`), bukan ledakan.
 
 ## Mengedit level: `Assets/Level.txt`
 ```
@@ -52,4 +58,4 @@ MAP
 - `HUD`: crosshair aktif (merah saat mengarah ke musuh), HP, sisa musuh, nama ruangan, mode kamera, pesan.
 - Teks baru di `English.gptext` dan `Russian.gptext`.
 
-Project Visual Studio (`Game.vcxproj` dan `.filters`) sudah diperbarui. Project Xcode (mac) belum.
+Project Visual Studio (`Game.vcxproj` dan `.filters`) sudah diperbarui. Project Xcode (`The maze.xcodeproj`) belum menyertakan file-file baru di atas.
