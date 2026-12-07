@@ -345,7 +345,14 @@ void EnemyActor::Die()
 	Game* game = GetGame();
 	DebrisActor::SpawnBurst(game, GetPosition() + Vector3::UnitZ * 110.0f,
 		Vector3(1.0f, 0.25f, 0.2f), 14, 450.0f, 0.35f);
-	game->GetAudioSystem()->PlayEvent("event:/Explosion2D");
+	// Death sound is the weapon (gunshot) sound. Played through the audio
+	// system, not mAudioComp, because the dead actor is deleted right away
+	// and its AudioComponent would cut the sound off.
+	SoundEvent deathSound = game->GetAudioSystem()->PlayEvent("event:/Shot");
+	if (deathSound.Is3D())
+	{
+		deathSound.Set3DAttributes(GetWorldTransform());
+	}
 	SetState(EDead);
 	game->OnEnemyKilled(this);
 }
