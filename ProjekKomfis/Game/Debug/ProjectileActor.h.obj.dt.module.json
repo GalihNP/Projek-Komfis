@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Debug\\ProjectileActor.obj",
+            "outputs": [
+                "Game\\Debug\\ProjectileActor.h.obj.dt.module.json",
+                "Game\\Debug\\ProjectileActor.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

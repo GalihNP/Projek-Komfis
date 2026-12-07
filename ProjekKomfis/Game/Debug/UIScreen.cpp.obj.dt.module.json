@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Debug\\UIScreen.obj",
+            "outputs": [
+                "Game\\Debug\\UIScreen.cpp.obj.dt.module.json",
+                "Game\\Debug\\UIScreen.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{
+	"TextMap":{
+		"PauseTitle": "ПАУЗА",
+		"ResumeButton": "Продолжить",
+		"QuitButton": "Уволиться",
+		"QuitText": "Вы хотите бросить курить?",
+		"OKButton": "ОК",
+		"CancelButton": "Отмена",
+		"RestartButton": "Заново",
+		"VictoryTitle": "МИССИЯ ВЫПОЛНЕНА",
+		"DefeatTitle": "ВЫ ПОГИБЛИ",
+		"TimeLabel": "Время",
+		"KillsLabel": "Убито",
+		"HealthLabel": "HP",
+		"EnemiesLeft": "ВРАГОВ ОСТАЛОСЬ",
+		"Corridor": "Коридор",
+		"ModeTPS": "Вид от третьего лица  [V]",
+		"ModeFPS": "Вид от первого лица  [V]",
+		"Controls": "WASD ходьба   Мышь обзор   ЛКМ огонь   Пробел прыжок   Shift бег   V камера   Esc пауза",
+		"Objective": "Найдите и уничтожьте всех врагов: {0}",
+		"RoomCleared": "зачищено!  +25 HP",
+		"AllClear": "ВСЕ ВРАГИ УНИЧТОЖЕНЫ",
+		"YouDied": "ВЫ ПОГИБЛИ"
+	}
+}

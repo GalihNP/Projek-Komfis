@@ -1,0 +1,25 @@
+{
+	"TextMap":{
+		"PauseTitle": "PAUSED",
+		"ResumeButton": "Resume",
+		"QuitButton": "Quit",
+		"QuitText": "Do you want to quit?",
+		"OKButton": "OK",
+		"CancelButton": "Cancel",
+		"RestartButton": "Play Again",
+		"VictoryTitle": "MISSION COMPLETE",
+		"DefeatTitle": "YOU DIED",
+		"TimeLabel": "Time",
+		"KillsLabel": "Kills",
+		"HealthLabel": "HP",
+		"EnemiesLeft": "ENEMIES LEFT",
+		"Corridor": "Corridor",
+		"ModeTPS": "Third person  [V]",
+		"ModeFPS": "First person  [V]",
+		"Controls": "WASD move   Mouse look   LMB shoot   Space jump   Shift sprint   V camera   Esc pause",
+		"Objective": "Hunt down all {0} enemies!",
+		"RoomCleared": "cleared!  +25 HP",
+		"AllClear": "ALL ENEMIES ELIMINATED",
+		"YouDied": "YOU DIED"
+	}
+}

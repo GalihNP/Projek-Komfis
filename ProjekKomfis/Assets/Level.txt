@@ -1,0 +1,57 @@
+; ------------------------------------------------------------------
+; Level layout. Edit freely!
+;
+;   ROOM <letter> <enemy count> <tint r g b> <name>
+;   CORRIDOR <tint r g b>
+;   MAP  (everything after this line is the grid)
+;
+; Grid legend (each cell is 250 x 250 units):
+;   #  wall           .  corridor floor
+;   A-Z  floor of that room      P  player start
+; A '#' inside a room becomes a pillar.
+; ------------------------------------------------------------------
+ROOM A 0 1.00 0.95 0.85 Barracks
+ROOM B 3 0.85 0.92 1.10 Great Hall
+ROOM C 2 1.10 0.85 0.72 Armory
+ROOM D 3 0.85 1.05 0.80 Courtyard
+ROOM E 2 1.05 1.00 0.75 Storage
+ROOM F 2 0.78 0.75 1.00 Crypt
+ROOM G 3 1.15 0.72 0.72 Throne Room
+CORRIDOR 0.75 0.75 0.75
+MAP
+################################################
+################################################
+################################################
+###CCCCCCCC#########FFFFFFFFFF##################
+###CC#CC#CC#########FFFFFFFFFF............######
+###CCCCCCCC.........FF#FF#FF#F............######
+###CCCCCCCC.........FFFFFFFFFF##########..######
+###CC#CC#CC#########FF#FF#FF#F##########..######
+###CCCCCCCC#########FFFFFFFFFF##########..######
+######..############FFFFFFFFFF##########..######
+######..#################..##########GGGGGGGGG##
+######..#################..##########GGGGGGGGG##
+######..############DDDDDDDDDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB#####DDDDDDDDDDDD#####GG#GGG#GG##
+###BBBBBBBBBBBB#####DDDDDDDDDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB#####DDD#DDDD#DDD#####GGGGGGGGG##
+###BBB#BBBB#BBB#####DDDDDDDDDDDD.....GGGGGGGGG##
+###BBBBBBBBBBBB#####DDDDD##DDDDD.....GG#GGG#GG##
+###BBBBBBBBBBBB.....DDDDD##DDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB.....DDDDDDDDDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB#####DDD#DDDD#DDD#####GGGGGGGGG##
+###BBB#BBBB#BBB#####DDDDDDDDDDDD#####GG#GGG#GG##
+###BBBBBBBBBBBB#####DDDDDDDDDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB#####DDDDDDDDDDDD#####GGGGGGGGG##
+###BBBBBBBBBBBB########..############GGGGGGGGG##
+#######..##############..############GGGGGGGGG##
+#######..##############..###############..######
+###AAAAAAAA#########EEEEEEEE############..######
+###AAAAAAAA#########EEEEEEEE############..######
+###AAAAAAAA.........EEE#EEEE############..######
+###AAAAPAAA.........EEE#EEEE..............######
+###AAAAAAAA#########EEEEEEEE..............######
+###AAAAAAAA#########EEEEEEEE####################
+################################################
+################################################
+################################################
