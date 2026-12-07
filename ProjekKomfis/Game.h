@@ -136,5 +136,4 @@ private:
 	bool mVictory;
 	bool mRestartRequested;
 	class SpriteComponent* mCrosshair;
-	SoundEvent mMusicEvent;
 };

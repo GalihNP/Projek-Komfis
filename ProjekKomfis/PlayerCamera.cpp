@@ -25,13 +25,13 @@ namespace
 
 PlayerCamera::PlayerCamera(Actor* owner)
 	:CameraComponent(owner)
-	,mMode(EThirdPerson)
+	,mMode(EFirstPerson)
 	,mPitch(-0.15f)
-	,mCurDist(cTPSDist)
-	,mCurShoulder(cTPSShoulder)
-	,mCurHeight(cTPSHeight)
+	,mCurDist(0.0f)
+	,mCurShoulder(0.0f)
+	,mCurHeight(cFPSHeight)
 	,mCameraPos(Vector3::Zero)
-	,mActualDist(cTPSDist)
+	,mActualDist(0.0f)
 {
 }
 

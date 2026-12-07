@@ -352,9 +352,6 @@ void Game::LoadData()
 	mHUD = new HUD(this);
 	
 
-	// Start music
-	mMusicEvent = mAudioSystem->PlayEvent("event:/Music");
-
 	// Enable relative mouse mode for camera look
 	SDL_SetRelativeMouseMode(SDL_TRUE);
 	// Make an initial call to get relative to clear out
