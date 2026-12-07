@@ -11,6 +11,7 @@
 #include "MeshComponent.h"
 #include "BoxComponent.h"
 #include "AudioComponent.h"
+#include "AudioSystem.h"
 #include "PlayerCamera.h"
 #include "ProjectileActor.h"
 #include "WallActor.h"
@@ -246,7 +247,14 @@ void PlayerActor::Fire()
 	shotDir.Normalize();
 
 	new ProjectileActor(game, this, true, muzzle, shotDir, cBulletDamage);
-	mAudioComp->PlayEvent("event:/Shot");
+	// Play the shot at the camera (listener) position. The camera is far from
+	// the player's feet (first and third person), so a 3D event placed on the
+	// actor could be attenuated to silence.
+	SoundEvent shotSound = game->GetAudioSystem()->PlayEvent("event:/Shot");
+	if (shotSound.Is3D())
+	{
+		shotSound.Set3DAttributes(Matrix4::CreateTranslation(mCamera->GetCameraPos()));
+	}
 }
 
 void PlayerActor::TakeDamage(int amount)

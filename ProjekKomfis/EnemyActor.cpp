@@ -12,6 +12,7 @@
 #include "AudioComponent.h"
 #include "TargetComponent.h"
 #include "PlayerActor.h"
+#include "PlayerCamera.h"
 #include "ProjectileActor.h"
 #include "Level.h"
 #include <random>
@@ -347,11 +348,13 @@ void EnemyActor::Die()
 		Vector3(1.0f, 0.25f, 0.2f), 14, 450.0f, 0.35f);
 	// Death sound is the weapon (gunshot) sound. Played through the audio
 	// system, not mAudioComp, because the dead actor is deleted right away
-	// and its AudioComponent would cut the sound off.
+	// and its AudioComponent would cut the sound off. Placed at the listener
+	// so it is always audible, same as the player's own shot.
 	SoundEvent deathSound = game->GetAudioSystem()->PlayEvent("event:/Shot");
-	if (deathSound.Is3D())
+	if (deathSound.Is3D() && game->GetPlayer())
 	{
-		deathSound.Set3DAttributes(GetWorldTransform());
+		deathSound.Set3DAttributes(Matrix4::CreateTranslation(
+			game->GetPlayer()->GetCamera()->GetCameraPos()));
 	}
 	SetState(EDead);
 	game->OnEnemyKilled(this);
