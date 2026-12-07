@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\BoneTransform.obj",
+            "outputs": [
+                "Game\\Release\\BoneTransform.h.obj.dt.module.json",
+                "Game\\Release\\BoneTransform.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

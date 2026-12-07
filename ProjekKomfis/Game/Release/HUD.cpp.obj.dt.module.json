@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\HUD.obj",
+            "outputs": [
+                "Game\\Release\\HUD.cpp.obj.dt.module.json",
+                "Game\\Release\\HUD.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

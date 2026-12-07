@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\BallActor.obj",
+            "outputs": [
+                "Game\\Release\\BallActor.h.obj.dt.module.json",
+                "Game\\Release\\BallActor.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

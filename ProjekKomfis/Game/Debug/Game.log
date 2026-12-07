@@ -1,4 +1,10 @@
-﻿  Game.vcxproj -> D:\KomfisProjek\ProjekKomfis\Debug\Game.exe
+﻿  EnemyActor.cpp
+  Game.cpp
+  HUD.cpp
+  PlayerActor.cpp
+  ProjectileActor.cpp
+  Generating Code...
+  Game.vcxproj -> D:\KomfisProjek\ProjekKomfis\Debug\Game.exe
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2.dll
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2_image.dll
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2_mixer.dll

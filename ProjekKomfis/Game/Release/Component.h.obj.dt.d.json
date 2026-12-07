@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\komfisprojek\\projekkomfis\\component.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\cstdint",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\yvals_core.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\sal.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\concurrencysal.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\vadefs.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\xkeycheck.h",
+            "d:\\kuli software\\vscommunity\\product\\vc\\tools\\msvc\\14.51.36231\\include\\stdint.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

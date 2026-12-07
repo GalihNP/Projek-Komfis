@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\CameraComponent.obj",
+            "outputs": [
+                "Game\\Release\\CameraComponent.cpp.obj.dt.module.json",
+                "Game\\Release\\CameraComponent.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

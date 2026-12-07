@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\Component.obj",
+            "outputs": [
+                "Game\\Release\\Component.h.obj.dt.module.json",
+                "Game\\Release\\Component.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

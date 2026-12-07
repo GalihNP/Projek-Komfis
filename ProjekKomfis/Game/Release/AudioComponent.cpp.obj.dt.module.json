@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\AudioComponent.obj",
+            "outputs": [
+                "Game\\Release\\AudioComponent.cpp.obj.dt.module.json",
+                "Game\\Release\\AudioComponent.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

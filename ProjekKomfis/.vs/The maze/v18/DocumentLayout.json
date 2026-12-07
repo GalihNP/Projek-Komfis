@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\KomfisProjek\\ProjekKomfis\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Actor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Actor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:AudioSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -33,6 +37,142 @@
     {
       "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\ProjectileActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:ProjectileActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Actor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Actor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Animation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Animation.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Animation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Animation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:AudioComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:AudioComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:AudioSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BallActor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BallActor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BallActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BallActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BallMove.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BallMove.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Shaders\\BasicMesh.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.vert||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Shaders\\BasicMesh.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BoneTransform.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BoneTransform.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BoxComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:BoxComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:CameraComponent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:CameraComponent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Collision.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Collision.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Collision.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Collision.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Component.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Component.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Component.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Component.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\DialogBox.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:DialogBox.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\DialogBox.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:DialogBox.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\FollowActor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:FollowActor.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\FollowActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:FollowActor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:FollowCamera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:FollowCamera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Font.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Font.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Font.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Font.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\HUD.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:HUD.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\HUD.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:HUD.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|D:\\KomfisProjek\\ProjekKomfis\\Math.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC508D87-495F-4554-932D-DD68388B63CC}|Game.vcxproj|solutionrelative:Math.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,96 +182,557 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Math.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Math.cpp",
+              "RelativeDocumentMoniker": "Math.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Math.cpp",
+              "RelativeToolTip": "Math.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:30:22.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Main.cpp",
+              "RelativeDocumentMoniker": "Main.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Main.cpp",
+              "RelativeToolTip": "Main.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:30:21.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HUD.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\HUD.h",
+              "RelativeDocumentMoniker": "HUD.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\HUD.h",
+              "RelativeToolTip": "HUD.h",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:30:20.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Component.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Component.h",
+              "RelativeDocumentMoniker": "Component.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Component.h",
+              "RelativeToolTip": "Component.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:38.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DialogBox.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\DialogBox.cpp",
+              "RelativeDocumentMoniker": "DialogBox.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\DialogBox.cpp",
+              "RelativeToolTip": "DialogBox.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:39.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DialogBox.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\DialogBox.h",
+              "RelativeDocumentMoniker": "DialogBox.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\DialogBox.h",
+              "RelativeToolTip": "DialogBox.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:40.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FollowActor.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\FollowActor.cpp",
+              "RelativeDocumentMoniker": "FollowActor.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\FollowActor.cpp",
+              "RelativeToolTip": "FollowActor.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:41.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FollowActor.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\FollowActor.h",
+              "RelativeDocumentMoniker": "FollowActor.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\FollowActor.h",
+              "RelativeToolTip": "FollowActor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:41.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FollowCamera.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.cpp",
+              "RelativeDocumentMoniker": "FollowCamera.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.cpp",
+              "RelativeToolTip": "FollowCamera.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:42.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FollowCamera.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.h",
+              "RelativeDocumentMoniker": "FollowCamera.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\FollowCamera.h",
+              "RelativeToolTip": "FollowCamera.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:43.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Font.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Font.cpp",
+              "RelativeDocumentMoniker": "Font.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Font.cpp",
+              "RelativeToolTip": "Font.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:43.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Font.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Font.h",
+              "RelativeDocumentMoniker": "Font.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Font.h",
+              "RelativeToolTip": "Font.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:44.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Game.cpp",
+              "RelativeDocumentMoniker": "Game.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Game.cpp",
+              "RelativeToolTip": "Game.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:44.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HUD.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\HUD.cpp",
+              "RelativeDocumentMoniker": "HUD.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\HUD.cpp",
+              "RelativeToolTip": "HUD.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:45.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Component.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Component.cpp",
+              "RelativeDocumentMoniker": "Component.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Component.cpp",
+              "RelativeToolTip": "Component.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:38.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Collision.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Collision.h",
+              "RelativeDocumentMoniker": "Collision.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Collision.h",
+              "RelativeToolTip": "Collision.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:37.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Actor.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Actor.cpp",
+              "RelativeDocumentMoniker": "Actor.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Actor.cpp",
+              "RelativeToolTip": "Actor.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:19.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Collision.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Collision.cpp",
+              "RelativeDocumentMoniker": "Collision.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Collision.cpp",
+              "RelativeToolTip": "Collision.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:36.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CameraComponent.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.h",
+              "RelativeDocumentMoniker": "CameraComponent.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.h",
+              "RelativeToolTip": "CameraComponent.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:35.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CameraComponent.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.cpp",
+              "RelativeDocumentMoniker": "CameraComponent.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\CameraComponent.cpp",
+              "RelativeToolTip": "CameraComponent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:34.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BoxComponent.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.h",
+              "RelativeDocumentMoniker": "BoxComponent.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.h",
+              "RelativeToolTip": "BoxComponent.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:34.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BoxComponent.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.cpp",
+              "RelativeDocumentMoniker": "BoxComponent.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BoxComponent.cpp",
+              "RelativeToolTip": "BoxComponent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:33.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BoneTransform.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.h",
+              "RelativeDocumentMoniker": "BoneTransform.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.h",
+              "RelativeToolTip": "BoneTransform.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:33.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BoneTransform.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.cpp",
+              "RelativeDocumentMoniker": "BoneTransform.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BoneTransform.cpp",
+              "RelativeToolTip": "BoneTransform.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:32.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BasicMesh.vert",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.vert",
+              "RelativeDocumentMoniker": "Shaders\\BasicMesh.vert",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.vert",
+              "RelativeToolTip": "Shaders\\BasicMesh.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T04:29:31.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BasicMesh.frag",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.frag",
+              "RelativeDocumentMoniker": "Shaders\\BasicMesh.frag",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Shaders\\BasicMesh.frag",
+              "RelativeToolTip": "Shaders\\BasicMesh.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T04:29:30.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BallMove.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.h",
+              "RelativeDocumentMoniker": "BallMove.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.h",
+              "RelativeToolTip": "BallMove.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:28.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BallActor.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BallActor.h",
+              "RelativeDocumentMoniker": "BallActor.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BallActor.h",
+              "RelativeToolTip": "BallActor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:27.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BallActor.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BallActor.cpp",
+              "RelativeDocumentMoniker": "BallActor.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BallActor.cpp",
+              "RelativeToolTip": "BallActor.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:27.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AudioSystem.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.h",
+              "RelativeDocumentMoniker": "AudioSystem.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.h",
+              "RelativeToolTip": "AudioSystem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:26.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AudioComponent.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.h",
+              "RelativeDocumentMoniker": "AudioComponent.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.h",
+              "RelativeToolTip": "AudioComponent.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:26.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AudioComponent.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.cpp",
+              "RelativeDocumentMoniker": "AudioComponent.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\AudioComponent.cpp",
+              "RelativeToolTip": "AudioComponent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:25.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Animation.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Animation.h",
+              "RelativeDocumentMoniker": "Animation.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Animation.h",
+              "RelativeToolTip": "Animation.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:25.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Animation.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Animation.cpp",
+              "RelativeDocumentMoniker": "Animation.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Animation.cpp",
+              "RelativeToolTip": "Animation.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T04:29:24.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Actor.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Actor.h",
+              "RelativeDocumentMoniker": "Actor.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Actor.h",
+              "RelativeToolTip": "Actor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-07T04:29:23.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Renderer.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Renderer.cpp",
+              "RelativeDocumentMoniker": "Renderer.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Renderer.cpp",
+              "RelativeToolTip": "Renderer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T03:07:45.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BallMove.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.cpp",
+              "RelativeDocumentMoniker": "BallMove.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.cpp",
+              "RelativeToolTip": "BallMove.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T03:14:27.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpriteComponent.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\SpriteComponent.cpp",
+              "RelativeDocumentMoniker": "SpriteComponent.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\SpriteComponent.cpp",
+              "RelativeToolTip": "SpriteComponent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T03:14:30.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TargetComponent.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\TargetComponent.cpp",
+              "RelativeDocumentMoniker": "TargetComponent.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\TargetComponent.cpp",
+              "RelativeToolTip": "TargetComponent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T03:14:33.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.h",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Game.h",
+              "RelativeDocumentMoniker": "Game.h",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Game.h",
+              "RelativeToolTip": "Game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T03:14:39.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UIScreen.cpp",
+              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\UIScreen.cpp",
+              "RelativeDocumentMoniker": "UIScreen.cpp",
+              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\UIScreen.cpp",
+              "RelativeToolTip": "UIScreen.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T06:24:18.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AudioSystem.cpp",
               "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.cpp",
               "RelativeDocumentMoniker": "AudioSystem.cpp",
               "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\AudioSystem.cpp",
               "RelativeToolTip": "AudioSystem.cpp",
-              "ViewState": "AgIAAAIBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-13T08:10:48.905Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UIScreen.cpp",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\UIScreen.cpp",
-              "RelativeDocumentMoniker": "UIScreen.cpp",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\UIScreen.cpp",
-              "RelativeToolTip": "UIScreen.cpp",
-              "ViewState": "AgIAAF0AAAAAAAAAAAAAACEAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-12T06:24:18.581Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Game.h",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Game.h",
-              "RelativeDocumentMoniker": "Game.h",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Game.h",
-              "RelativeToolTip": "Game.h",
-              "ViewState": "AgIAAA4AAAAAAAAAAADwvxQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T03:14:39.75Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TargetComponent.cpp",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\TargetComponent.cpp",
-              "RelativeDocumentMoniker": "TargetComponent.cpp",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\TargetComponent.cpp",
-              "RelativeToolTip": "TargetComponent.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T03:14:33.025Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SpriteComponent.cpp",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\SpriteComponent.cpp",
-              "RelativeDocumentMoniker": "SpriteComponent.cpp",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\SpriteComponent.cpp",
-              "RelativeToolTip": "SpriteComponent.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T03:14:30.499Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "BallMove.cpp",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.cpp",
-              "RelativeDocumentMoniker": "BallMove.cpp",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\BallMove.cpp",
-              "RelativeToolTip": "BallMove.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T03:14:27.854Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Renderer.cpp",
-              "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\Renderer.cpp",
-              "RelativeDocumentMoniker": "Renderer.cpp",
-              "ToolTip": "D:\\KomfisProjek\\ProjekKomfis\\Renderer.cpp",
-              "RelativeToolTip": "Renderer.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAADwvxIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T03:07:45.157Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "ProjectileActor.h",
               "DocumentMoniker": "D:\\KomfisProjek\\ProjekKomfis\\ProjectileActor.h",
               "RelativeDocumentMoniker": "ProjectileActor.h",

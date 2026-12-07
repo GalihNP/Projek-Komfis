@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\SpriteComponent.obj",
+            "outputs": [
+                "Game\\Release\\SpriteComponent.cpp.obj.dt.module.json",
+                "Game\\Release\\SpriteComponent.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

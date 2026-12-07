@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\Collision.obj",
+            "outputs": [
+                "Game\\Release\\Collision.cpp.obj.dt.module.json",
+                "Game\\Release\\Collision.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

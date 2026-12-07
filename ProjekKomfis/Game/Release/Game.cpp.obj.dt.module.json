@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Game\\Release\\Game.obj",
+            "outputs": [
+                "Game\\Release\\Game.cpp.obj.dt.module.json",
+                "Game\\Release\\Game.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
