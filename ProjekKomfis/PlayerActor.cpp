@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// The player character
-// ----------------------------------------------------------------
-
 #include "PlayerActor.h"
 #include <SDL/SDL.h>
 #include "Game.h"
@@ -19,14 +15,13 @@
 
 namespace
 {
-	const float cMouseSensitivity = 0.0025f; // radians per mouse pixel
+	const float cMouseSensitivity = 0.0025f;
 	const float cRunSpeed = 450.0f;
 	const float cSprintSpeed = 700.0f;
 	const float cJumpSpeed = 520.0f;
 	const float cGravity = 1400.0f;
 	const float cFireInterval = 0.16f;
-	const int cBulletDamage = 34;          // 3 hits per enemy
-	// First-person rifle placement relative to the camera
+	const int cBulletDamage = 34;
 	const float cRifleForward = 30.0f;
 	const float cRifleRight = 16.0f;
 	const float cRifleDown = 20.0f;
@@ -51,8 +46,6 @@ PlayerActor::PlayerActor(Game* game)
 	mMeshComp->SetSkeleton(game->GetSkeleton("Assets/CatWarrior.gpskel"));
 	UpdateAnimation(false);
 
-	// Collision box around the body (not the mesh bounds, which
-	// include the outstretched arms of the bind pose)
 	mBox = new BoxComponent(this);
 	mBox->SetObjectBox(AABB(Vector3(-45.0f, -45.0f, 0.0f),
 		Vector3(45.0f, 45.0f, 215.0f)));
@@ -61,7 +54,6 @@ PlayerActor::PlayerActor(Game* game)
 	mAudioComp = new AudioComponent(this);
 	mCamera = new PlayerCamera(this);
 
-	// Rifle shown only in first person
 	mRifle = new Actor(game);
 	mRifleMesh = new MeshComponent(mRifle);
 	mRifleMesh->SetMesh(game->GetRenderer()->GetMesh("Assets/Rifle.gpmesh"));
@@ -90,11 +82,9 @@ void PlayerActor::ActorInput(const uint8_t* keys)
 		return;
 	}
 
-	// Mouse: horizontal turns the character, vertical tilts the camera
 	SetYaw(mYaw + x * cMouseSensitivity);
 	mCamera->AddPitch(-y * cMouseSensitivity);
 
-	// WASD relative to where we're facing
 	mMoveInput = Vector3::Zero;
 	if (keys[SDL_SCANCODE_W]) { mMoveInput.x += 1.0f; }
 	if (keys[SDL_SCANCODE_S]) { mMoveInput.x -= 1.0f; }
@@ -117,7 +107,6 @@ void PlayerActor::UpdateActor(float deltaTime)
 	mFireCooldown -= deltaTime;
 	mHurtTimer -= deltaTime;
 
-	// Horizontal movement
 	Vector3 pos = GetPosition();
 	Vector3 move = GetForward() * mMoveInput.x + GetRight() * mMoveInput.y;
 	bool moving = move.LengthSq() > 0.01f;
@@ -128,7 +117,6 @@ void PlayerActor::UpdateActor(float deltaTime)
 		pos += move * speed * deltaTime;
 	}
 
-	// Jumping / gravity
 	mVertSpeed -= cGravity * deltaTime;
 	pos.z += mVertSpeed * deltaTime;
 	if (pos.z <= kFloorZ)
@@ -139,18 +127,15 @@ void PlayerActor::UpdateActor(float deltaTime)
 	}
 	SetPosition(pos);
 
-	// Slide along walls
 	GetGame()->ResolveWallCollisions(this, mBox);
 
 	UpdateAnimation(moving);
 
-	// Camera follows after we've moved
 	mCamera->UpdateView(deltaTime);
 	mMeshComp->SetVisible(!mCamera->IsTooCloseToOwner());
 	UpdateRifle();
 	UpdateShotSounds();
 
-	// Hurt flash on the character model
 	mMeshComp->SetEmissive(mHurtTimer > 0.0f ?
 		Vector3(0.5f, 0.05f, 0.05f) : Vector3::Zero);
 
@@ -192,7 +177,6 @@ void PlayerActor::UpdateRifle()
 	Vector3 pos = mCamera->GetCameraPos() + forward * cRifleForward +
 		GetRight() * cRifleRight - up * cRifleDown;
 	mRifle->SetPosition(pos);
-	// Pitch about local Y (negative = nose up), then yaw about Z
 	Quaternion q = Quaternion::Concatenate(
 		Quaternion(Vector3::UnitY, -mCamera->GetPitch()),
 		Quaternion(Vector3::UnitZ, mYaw));
@@ -204,13 +188,11 @@ Vector3 PlayerActor::GetMuzzlePos() const
 {
 	if (mCamera->IsInsideHead())
 	{
-		// Tip of the first-person rifle
 		Vector3 forward = mCamera->GetViewForward();
 		Vector3 up = mCamera->GetViewUp();
 		return mCamera->GetCameraPos() + forward * (cRifleForward + 60.0f) +
 			GetRight() * cRifleRight - up * (cRifleDown - 6.0f);
 	}
-	// Third person: from the character's right hand area
 	return GetPosition() + Vector3::UnitZ * 140.0f +
 		GetForward() * 55.0f + GetRight() * 30.0f;
 }
@@ -221,7 +203,6 @@ void PlayerActor::Fire()
 	Game* game = GetGame();
 	PhysWorld* phys = game->GetPhysWorld();
 
-	// What's under the crosshair? (ray from the camera through screen center)
 	Vector3 start, dir;
 	game->GetRenderer()->GetScreenDirection(start, dir);
 	Vector3 aim = start + dir * 8000.0f;
@@ -231,9 +212,7 @@ void PlayerActor::Fire()
 		aim = info.mPoint;
 	}
 
-	// Shoot from the gun towards that point
 	Vector3 muzzle = GetMuzzlePos();
-	// If the muzzle is poking through a wall, fire from the chest instead
 	Vector3 chest = GetPosition() + Vector3::UnitZ * 140.0f;
 	if (phys->SegmentCastFiltered(LineSegment(chest, muzzle), info,
 		[](Actor* a) { return dynamic_cast<WallActor*>(a) != nullptr; }))
@@ -248,14 +227,10 @@ void PlayerActor::Fire()
 	shotDir.Normalize();
 
 	new ProjectileActor(game, this, true, muzzle, shotDir, cBulletDamage);
-	// Play the shot at the camera (listener) position. The camera is far from
-	// the player's feet (first and third person), so a 3D event placed on the
-	// actor could be attenuated to silence.
 	SoundEvent shotSound = game->GetAudioSystem()->PlayEvent("event:/Shot");
 	if (shotSound.Is3D())
 	{
 		shotSound.Set3DAttributes(Matrix4::CreateTranslation(mCamera->GetCameraPos()));
-		// Keep following the camera until the sound finishes
 		mShotSounds.push_back(shotSound);
 	}
 }

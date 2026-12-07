@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Multi-room level loaded from a text file
-// ----------------------------------------------------------------
-
 #include "Level.h"
 #include <fstream>
 #include <sstream>
@@ -31,7 +27,6 @@ bool Level::Load(const std::string& fileName)
 	std::string line;
 	while (std::getline(file, line))
 	{
-		// Strip Windows line endings
 		if (!line.empty() && line.back() == '\r')
 		{
 			line.pop_back();
@@ -55,7 +50,6 @@ bool Level::Load(const std::string& fileName)
 		}
 		else if (keyword == "ROOM")
 		{
-			// ROOM <letter> <enemies> <r> <g> <b> <name...>
 			Room room;
 			ss >> room.mId >> room.mEnemyCount
 				>> room.mTint.x >> room.mTint.y >> room.mTint.z;
@@ -91,13 +85,11 @@ bool Level::Load(const std::string& fileName)
 	{
 		mWidth = (std::max)(mWidth, static_cast<int>(row.size()));
 	}
-	// Pad short rows with walls
 	for (auto& row : mGrid)
 	{
 		row.resize(mWidth, '#');
 	}
 
-	// Assign every floor cell to a room
 	mCellRoom.assign(mWidth * mHeight, -1);
 	bool foundStart = false;
 	for (int r = 0; r < mHeight; r++)
@@ -122,7 +114,6 @@ bool Level::Load(const std::string& fileName)
 		}
 	}
 
-	// The 'P' cell belongs to whichever room surrounds it
 	for (int r = 0; r < mHeight; r++)
 	{
 		for (int c = 0; c < mWidth; c++)
@@ -210,7 +201,6 @@ int Level::GetRoomAt(const Vector3& pos) const
 
 int Level::GetRoomNear(int row, int col) const
 {
-	// Prefer direct neighbours, then diagonals
 	static const int offsets[8][2] = {
 		{ -1, 0 }, { 1, 0 }, { 0, -1 }, { 0, 1 },
 		{ -1, -1 }, { -1, 1 }, { 1, -1 }, { 1, 1 }
@@ -226,8 +216,6 @@ int Level::GetRoomNear(int row, int col) const
 	return -1;
 }
 
-// Map rows go "up" the screen = +X (forward at start), columns go right = +Y.
-// The map is centered on the world origin.
 Vector3 Level::CellCenter(int row, int col) const
 {
 	float x = (mHeight * 0.5f - row - 0.5f) * kCellSize;
@@ -264,7 +252,6 @@ bool Level::RandomPointInRoom(int roomIndex, std::mt19937& rng,
 			candidates.emplace_back(cell);
 		}
 	}
-	// Small rooms may have no fully open cells; fall back to any cell
 	if (candidates.empty())
 	{
 		candidates = room.mCells;
@@ -277,7 +264,6 @@ bool Level::RandomPointInRoom(int roomIndex, std::mt19937& rng,
 	std::uniform_int_distribution<size_t> pick(0, candidates.size() - 1);
 	int cell = candidates[pick(rng)];
 	outPos = CellCenter(cell / mWidth, cell % mWidth);
-	// Jitter inside the cell so enemies don't line up on a grid
 	std::uniform_real_distribution<float> jitter(-60.0f, 60.0f);
 	outPos.x += jitter(rng);
 	outPos.y += jitter(rng);

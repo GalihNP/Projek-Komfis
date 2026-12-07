@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Player camera (third person / first person)
-// ----------------------------------------------------------------
-
 #include "PlayerCamera.h"
 #include "Actor.h"
 #include "Game.h"
@@ -11,15 +7,11 @@
 
 namespace
 {
-	// Third person
-	const float cTPSDist = 330.0f;     // distance behind the pivot
-	const float cTPSShoulder = 55.0f;  // offset to the right
-	const float cTPSHeight = 175.0f;   // pivot height above the feet
-	// First person
-	const float cFPSHeight = 195.0f;   // eye height above the feet
-	// How quickly the camera blends when switching modes
+	const float cTPSDist = 330.0f;
+	const float cTPSShoulder = 55.0f;
+	const float cTPSHeight = 175.0f;
+	const float cFPSHeight = 195.0f;
 	const float cBlendSpeed = 10.0f;
-	// Keep this far away from walls
 	const float cWallPadding = 20.0f;
 }
 
@@ -70,7 +62,6 @@ void PlayerCamera::AddPitch(float delta)
 
 void PlayerCamera::ClampPitch()
 {
-	// In third person don't let the camera dive under the floor
 	float maxUp = Math::ToRadians(mMode == EThirdPerson ? 50.0f : 80.0f);
 	float maxDown = Math::ToRadians(mMode == EThirdPerson ? 65.0f : 80.0f);
 	mPitch = Math::Clamp(mPitch, -maxDown, maxUp);
@@ -96,14 +87,12 @@ void PlayerCamera::SnapToTarget()
 
 void PlayerCamera::UpdateView(float deltaTime)
 {
-	// Blend towards the current mode's settings
 	float targetDist, targetShoulder, targetHeight;
 	GetTargets(targetDist, targetShoulder, targetHeight);
 	float f = Math::Min(1.0f, deltaTime * cBlendSpeed);
 	mCurDist = Math::Lerp(mCurDist, targetDist, f);
 	mCurShoulder = Math::Lerp(mCurShoulder, targetShoulder, f);
 	mCurHeight = Math::Lerp(mCurHeight, targetHeight, f);
-	// Snap the last few units so FPS ends up exactly at the eyes
 	if (Math::Abs(mCurDist - targetDist) < 1.0f)
 	{
 		mCurDist = targetDist;
@@ -115,7 +104,6 @@ void PlayerCamera::UpdateView(float deltaTime)
 	Vector3 desired = pivot - forward * mCurDist +
 		mOwner->GetRight() * mCurShoulder;
 
-	// Third person: don't let level geometry get between camera and player
 	if (mCurDist > 1.0f)
 	{
 		LineSegment l(pivot, desired);

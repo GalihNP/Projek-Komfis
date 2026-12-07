@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// One solid block of level wall
-// ----------------------------------------------------------------
-
 #include "WallActor.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -13,7 +9,6 @@
 WallActor::WallActor(Game* game, const Vector3& tint)
 	:Actor(game)
 {
-	// Block mesh is 1x1x1, so a uniform scale gives one full map cell
 	SetScale(kCellSize);
 	MeshComponent* mc = new MeshComponent(this);
 	Mesh* mesh = game->GetRenderer()->GetMesh("Assets/WallBlock.gpmesh");

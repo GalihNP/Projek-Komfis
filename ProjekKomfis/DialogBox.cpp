@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "DialogBox.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -15,7 +7,6 @@ DialogBox::DialogBox(Game* game, const std::string& text,
 	std::function<void()> onOK)
 	:UIScreen(game)
 {
-	// Adjust positions for dialog box
 	mBGPos = Vector2(0.0f, 0.0f);
 	mTitlePos = Vector2(0.0f, 100.0f);
 	mNextButtonPos = Vector2(0.0f, 0.0f);
@@ -25,7 +16,7 @@ DialogBox::DialogBox(Game* game, const std::string& text,
 	AddButton("OKButton", [onOK]() {
 		onOK();
 	});
-	AddButton("CancelButton", [this]() { 
+	AddButton("CancelButton", [this]() {
 		Close();
 	});
 }

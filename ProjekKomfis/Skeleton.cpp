@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "Skeleton.h"
 #include <fstream>
 #include <sstream>
@@ -37,7 +29,6 @@ bool Skeleton::Load(const std::string& fileName)
 
 	int ver = doc["version"].GetInt();
 
-	// Check the metadata
 	if (ver != 1)
 	{
 		SDL_Log("Skeleton %s unknown format", fileName.c_str());
@@ -118,7 +109,6 @@ bool Skeleton::Load(const std::string& fileName)
 		mBones.emplace_back(temp);
 	}
 
-	// Now that we have the bones
 	ComputeGlobalInvBindPose();
 
 	return true;
@@ -126,23 +116,16 @@ bool Skeleton::Load(const std::string& fileName)
 
 void Skeleton::ComputeGlobalInvBindPose()
 {
-	// Resize to number of bones, which automatically fills identity
 	mGlobalInvBindPoses.resize(GetNumBones());
-	
-	// Step 1: Compute global bind pose for each bone
-	
-	// The global bind pose for root is just the local bind pose
+
 	mGlobalInvBindPoses[0] = mBones[0].mLocalBindPose.ToMatrix();
 
-	// Each remaining bone's global bind pose is its local pose
-	// multiplied by the parent's global bind pose
 	for (size_t i = 1; i < mGlobalInvBindPoses.size(); i++)
 	{
 		Matrix4 localMat = mBones[i].mLocalBindPose.ToMatrix();
 		mGlobalInvBindPoses[i] = localMat * mGlobalInvBindPoses[mBones[i].mParent];
 	}
 
-	// Step 2: Invert
 	for (size_t i = 0; i < mGlobalInvBindPoses.size(); i++)
 	{
 		mGlobalInvBindPoses[i].Invert();

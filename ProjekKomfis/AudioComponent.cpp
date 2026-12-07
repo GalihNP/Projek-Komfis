@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "AudioComponent.h"
 #include "Actor.h"
 #include "Game.h"
@@ -25,7 +17,6 @@ void AudioComponent::Update(float deltaTime)
 {
 	Component::Update(deltaTime);
 
-	// Remove invalid 2D events
 	auto iter = mEvents2D.begin();
 	while (iter != mEvents2D.end())
 	{
@@ -39,7 +30,6 @@ void AudioComponent::Update(float deltaTime)
 		}
 	}
 
-	// Remove invalid 3D events
 	iter = mEvents3D.begin();
 	while (iter != mEvents3D.end())
 	{
@@ -56,7 +46,6 @@ void AudioComponent::Update(float deltaTime)
 
 void AudioComponent::OnUpdateWorldTransform()
 {
-	// Update 3D events' world transforms
 	Matrix4 world = mOwner->GetWorldTransform();
 	for (auto& event : mEvents3D)
 	{
@@ -70,11 +59,9 @@ void AudioComponent::OnUpdateWorldTransform()
 SoundEvent AudioComponent::PlayEvent(const std::string& name)
 {
 	SoundEvent e = mOwner->GetGame()->GetAudioSystem()->PlayEvent(name);
-	// Is this 2D or 3D?
 	if (e.Is3D())
 	{
 		mEvents3D.emplace_back(e);
-		// Set initial 3D attributes
 		e.Set3DAttributes(mOwner->GetWorldTransform());
 	}
 	else
@@ -86,7 +73,6 @@ SoundEvent AudioComponent::PlayEvent(const std::string& name)
 
 void AudioComponent::StopAllEvents()
 {
-	// Stop all sounds
 	for (auto& e : mEvents2D)
 	{
 		e.Stop();
@@ -95,7 +81,6 @@ void AudioComponent::StopAllEvents()
 	{
 		e.Stop();
 	}
-	// Clear events
 	mEvents2D.clear();
 	mEvents3D.clear();
 }

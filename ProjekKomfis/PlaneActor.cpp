@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "PlaneActor.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -20,7 +12,6 @@ PlaneActor::PlaneActor(Game* game)
 	mMeshComp = new MeshComponent(this);
 	Mesh* mesh = GetGame()->GetRenderer()->GetMesh("Assets/Plane.gpmesh");
 	mMeshComp->SetMesh(mesh);
-	// Add collision box
 	mBox = new BoxComponent(this);
 	mBox->SetObjectBox(mesh->GetBox());
 

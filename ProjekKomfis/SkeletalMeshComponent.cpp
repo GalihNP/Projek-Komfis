@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "SkeletalMeshComponent.h"
 #include "Shader.h"
 #include "Mesh.h"
@@ -30,25 +22,19 @@ void SkeletalMeshComponent::Draw(Shader* shader)
 {
 	if (mMesh)
 	{
-		// Set the world transform
-		shader->SetMatrixUniform("uWorldTransform", 
+		shader->SetMatrixUniform("uWorldTransform",
 			mOwner->GetWorldTransform());
-		// Set the matrix palette
-		shader->SetMatrixUniforms("uMatrixPalette", &mPalette.mEntry[0], 
+		shader->SetMatrixUniforms("uMatrixPalette", &mPalette.mEntry[0],
 			MAX_SKELETON_BONES);
-		// Set specular power
 		shader->SetFloatUniform("uSpecPower", mMesh->GetSpecPower());
 		SetColorUniforms(shader);
-		// Set the active texture
 		Texture* t = mMesh->GetTexture(mTextureIndex);
 		if (t)
 		{
 			t->SetActive();
 		}
-		// Set the mesh's vertex array as active
 		VertexArray* va = mMesh->GetVertexArray();
 		va->SetActive();
-		// Draw
 		glDrawElements(GL_TRIANGLES, va->GetNumIndices(), GL_UNSIGNED_INT, nullptr);
 	}
 }
@@ -58,13 +44,11 @@ void SkeletalMeshComponent::Update(float deltaTime)
 	if (mAnimation && mSkeleton)
 	{
 		mAnimTime += deltaTime * mAnimPlayRate;
-		// Wrap around anim time if past duration
 		while (mAnimTime > mAnimation->GetDuration())
 		{
 			mAnimTime -= mAnimation->GetDuration();
 		}
 
-		// Recompute matrix palette
 		ComputeMatrixPalette();
 	}
 }
@@ -88,10 +72,8 @@ void SkeletalMeshComponent::ComputeMatrixPalette()
 	std::vector<Matrix4> currentPoses;
 	mAnimation->GetGlobalPoseAtTime(currentPoses, mSkeleton, mAnimTime);
 
-	// Setup the palette for each bone
 	for (size_t i = 0; i < mSkeleton->GetNumBones(); i++)
 	{
-		// Global inverse bind pose matrix times current pose matrix
 		mPalette.mEntry[i] = globalInvBindPoses[i] * currentPoses[i];
 	}
 }

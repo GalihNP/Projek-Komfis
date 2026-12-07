@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "FollowActor.h"
 #include "SkeletalMeshComponent.h"
 #include "Game.h"
@@ -32,7 +24,6 @@ void FollowActor::ActorInput(const uint8_t* keys)
 {
 	float forwardSpeed = 0.0f;
 	float angularSpeed = 0.0f;
-	// wasd movement
 	if (keys[SDL_SCANCODE_W])
 	{
 		forwardSpeed += 400.0f;
@@ -50,13 +41,11 @@ void FollowActor::ActorInput(const uint8_t* keys)
 		angularSpeed += Math::Pi;
 	}
 
-	// Did we just start moving?
 	if (!mMoving && !Math::NearZero(forwardSpeed))
 	{
 		mMoving = true;
 		mMeshComp->PlayAnimation(GetGame()->GetAnimation("Assets/CatRunSprint.gpanim"), 1.25f);
 	}
-	// Or did we just stop moving?
 	else if (mMoving && Math::NearZero(forwardSpeed))
 	{
 		mMoving = false;

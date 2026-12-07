@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Shown when the mission ends (all enemies dead, or player dead)
-// ----------------------------------------------------------------
-
 #pragma once
 #include "UIScreen.h"
 

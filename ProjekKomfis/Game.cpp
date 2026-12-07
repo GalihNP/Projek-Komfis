@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "Game.h"
 #include <algorithm>
 #include "Renderer.h"
@@ -51,7 +43,7 @@ Game::Game()
 ,mVictory(false)
 ,mRestartRequested(false)
 {
-	
+
 }
 
 bool Game::Initialize()
@@ -62,7 +54,6 @@ bool Game::Initialize()
 		return false;
 	}
 
-	// Create the renderer
 	mRenderer = new Renderer(this);
 	if (!mRenderer->Initialize(1024.0f, 768.0f))
 	{
@@ -72,7 +63,6 @@ bool Game::Initialize()
 		return false;
 	}
 
-	// Create the audio system
 	mAudioSystem = new AudioSystem(this);
 	if (!mAudioSystem->Initialize())
 	{
@@ -83,10 +73,8 @@ bool Game::Initialize()
 		return false;
 	}
 
-	// Create the physics world
 	mPhysWorld = new PhysWorld(this);
-	
-	// Initialize SDL_ttf
+
 	if (TTF_Init() != 0)
 	{
 		SDL_Log("Failed to initialize SDL_ttf");
@@ -96,7 +84,7 @@ bool Game::Initialize()
 	LoadData();
 
 	mTicksCount = SDL_GetTicks();
-	
+
 	return true;
 }
 
@@ -131,7 +119,6 @@ void Game::ProcessInput()
 			case SDL_QUIT:
 				mGameState = EQuit;
 				break;
-			// This fires when a key's initially pressed
 			case SDL_KEYDOWN:
 				if (!event.key.repeat)
 				{
@@ -161,7 +148,7 @@ void Game::ProcessInput()
 				break;
 		}
 	}
-	
+
 	const Uint8* state = SDL_GetKeyboardState(NULL);
 	if (mGameState == EGameplay)
 	{
@@ -184,12 +171,10 @@ void Game::HandleKeyPress(int key)
 	switch (key)
 	{
 	case SDLK_ESCAPE:
-		// Create pause menu
 		new PauseMenu(this);
 		break;
 	case '-':
 	{
-		// Reduce master volume
 		float volume = mAudioSystem->GetBusVolume("bus:/");
 		volume = Math::Max(0.0f, volume - 0.1f);
 		mAudioSystem->SetBusVolume("bus:/", volume);
@@ -197,7 +182,6 @@ void Game::HandleKeyPress(int key)
 	}
 	case '=':
 	{
-		// Increase master volume
 		float volume = mAudioSystem->GetBusVolume("bus:/");
 		volume = Math::Min(1.0f, volume + 0.1f);
 		mAudioSystem->SetBusVolume("bus:/", volume);
@@ -205,19 +189,16 @@ void Game::HandleKeyPress(int key)
 	}
 	case '1':
 	{
-		// Load English text
 		LoadText("Assets/English.gptext");
 		break;
 	}
 	case '2':
 	{
-		// Load Russian text
 		LoadText("Assets/Russian.gptext");
 		break;
 	}
 	case SDLK_v:
 	case SDLK_F5:
-		// Switch between third person and first person
 		if (mPlayer)
 		{
 			mPlayer->ToggleCameraMode();
@@ -225,7 +206,6 @@ void Game::HandleKeyPress(int key)
 		break;
 	case SDL_BUTTON_LEFT:
 	{
-		// (Shooting is handled in PlayerActor so holding fires continuously)
 		break;
 	}
 	default:
@@ -235,8 +215,6 @@ void Game::HandleKeyPress(int key)
 
 void Game::UpdateGame()
 {
-	// Compute delta time
-	// Wait until 16ms has elapsed since last frame
 	while (!SDL_TICKS_PASSED(SDL_GetTicks(), mTicksCount + 16))
 		;
 
@@ -247,7 +225,6 @@ void Game::UpdateGame()
 	}
 	mTicksCount = SDL_GetTicks();
 
-	// Restart requested from the game over screen?
 	if (mRestartRequested)
 	{
 		mRestartRequested = false;
@@ -270,7 +247,6 @@ void Game::UpdateGame()
 			}
 		}
 
-		// Update all actors
 		mUpdatingActors = true;
 		for (auto actor : mActors)
 		{
@@ -278,7 +254,6 @@ void Game::UpdateGame()
 		}
 		mUpdatingActors = false;
 
-		// Move any pending actors to mActors
 		for (auto pending : mPendingActors)
 		{
 			pending->ComputeWorldTransform();
@@ -286,7 +261,6 @@ void Game::UpdateGame()
 		}
 		mPendingActors.clear();
 
-		// Add any dead actors to a temp vector
 		std::vector<Actor*> deadActors;
 		for (auto actor : mActors)
 		{
@@ -296,17 +270,14 @@ void Game::UpdateGame()
 			}
 		}
 
-		// Delete dead actors (which removes them from mActors)
 		for (auto actor : deadActors)
 		{
 			delete actor;
 		}
 	}
 
-	// Update audio system
 	mAudioSystem->Update(deltaTime);
-	
-	// Update UI screens
+
 	for (auto ui : mUIStack)
 	{
 		if (ui->GetState() == UIScreen::EActive)
@@ -314,7 +285,6 @@ void Game::UpdateGame()
 			ui->Update(deltaTime);
 		}
 	}
-	// Delete any UIScreens that are closed
 	auto iter = mUIStack.begin();
 	while (iter != mUIStack.end())
 	{
@@ -337,27 +307,19 @@ void Game::GenerateOutput()
 
 void Game::LoadData()
 {
-	// Load English text
 	LoadText("Assets/English.gptext");
 
-	// Setup lights
-	// (angled so each wall direction gets a different shade)
 	mRenderer->SetAmbientLight(Vector3(0.36f, 0.36f, 0.4f));
 	DirectionalLight& dir = mRenderer->GetDirectionalLight();
 	dir.mDirection = Vector3::Normalize(Vector3(0.35f, 0.25f, -0.9f));
 	dir.mDiffuseColor = Vector3(0.85f, 0.8f, 0.7f);
 	dir.mSpecColor = Vector3(0.3f, 0.3f, 0.3f);
 
-	// UI elements
 	mHUD = new HUD(this);
-	
 
-	// Enable relative mouse mode for camera look
 	SDL_SetRelativeMouseMode(SDL_TRUE);
-	// Make an initial call to get relative to clear out
 	SDL_GetRelativeMouseState(nullptr, nullptr);
 
-	// Load and build the level (rooms, player, enemies)
 	mLevel = new Level();
 	if (!mLevel->Load("Assets/Level.txt"))
 	{
@@ -388,7 +350,6 @@ void Game::LoadLevel()
 
 void Game::UnloadLevel()
 {
-	// ~Actor removes itself from these vectors
 	while (!mPendingActors.empty())
 	{
 		delete mPendingActors.back();
@@ -407,9 +368,7 @@ void Game::BuildLevelGeometry()
 	auto tintFor = [&](int room) {
 		return room >= 0 ? rooms[room].mTint : level.GetCorridorTint();
 	};
-	// Planes are 100x100 in the mesh, so this scale makes them one cell
 	const float planeScale = kCellSize / 100.0f;
-	// Give floor/ceiling collision a bit of thickness
 	const AABB planeBox(Vector3(-50.0f, -50.0f, -4.0f), Vector3(50.0f, 50.0f, 4.0f));
 
 	for (int r = 0; r < level.GetHeight(); r++)
@@ -420,14 +379,12 @@ void Game::BuildLevelGeometry()
 			if (level.IsFloor(r, c))
 			{
 				Vector3 tint = tintFor(level.GetRoomAtCell(r, c));
-				// Floor
 				PlaneActor* p = new PlaneActor(this);
 				p->SetScale(planeScale);
 				p->SetPosition(center);
 				p->GetBox()->SetObjectBox(planeBox);
 				p->GetMeshComp()->SetTint(tint);
 				p->ComputeWorldTransform();
-				// Ceiling (flipped upside down, a bit darker)
 				p = new PlaneActor(this);
 				p->SetScale(planeScale);
 				p->SetPosition(center + Vector3::UnitZ * kWallHeight);
@@ -438,14 +395,12 @@ void Game::BuildLevelGeometry()
 			}
 			else if (level.IsVisibleWall(r, c))
 			{
-				// Stack cubes up to the ceiling
 				Vector3 tint = tintFor(level.GetRoomNear(r, c));
 				int blocks = static_cast<int>(kWallHeight / kCellSize + 0.5f);
 				for (int i = 0; i < blocks; i++)
 				{
 					WallActor* w = new WallActor(this, tint);
 					w->SetPosition(center + Vector3::UnitZ * (kCellSize * (i + 0.5f)));
-					// Update the collision box now (casts run before the first frame)
 					w->ComputeWorldTransform();
 				}
 			}
@@ -460,8 +415,6 @@ void Game::SpawnEnemies()
 	mTotalEnemies = 0;
 	std::vector<Vector3> used;
 	std::uniform_real_distribution<float> angle(-Math::Pi, Math::Pi);
-	// Don't spawn anyone the player can see from the start position,
-	// so the mission doesn't begin with a surprise firefight
 	const Vector3 startEye = mLevel->GetPlayerStart() + Vector3::UnitZ * 190.0f;
 	auto visibleFromStart = [this, &startEye](const Vector3& pos) {
 		PhysWorld::CollisionInfo info;
@@ -475,7 +428,6 @@ void Game::SpawnEnemies()
 	{
 		for (int n = 0; n < rooms[i].mEnemyCount; n++)
 		{
-			// Try a few random spots so enemies don't stack on each other
 			Vector3 pos;
 			bool found = false;
 			for (int attempt = 0; attempt < 60 && !found; attempt++)
@@ -540,7 +492,6 @@ void Game::RemoveEnemy(EnemyActor* enemy)
 void Game::ResolveWallCollisions(Actor* actor, BoxComponent* box)
 {
 	actor->ComputeWorldTransform();
-	// A few passes handle corners where two walls overlap at once
 	for (int pass = 0; pass < 3; pass++)
 	{
 		bool pushed = false;
@@ -552,7 +503,6 @@ void Game::ResolveWallCollisions(Actor* actor, BoxComponent* box)
 			{
 				continue;
 			}
-			// Smallest push on X or Y that separates the boxes
 			float dx1 = b.mMax.x - a.mMin.x;
 			float dx2 = b.mMin.x - a.mMax.x;
 			float dy1 = b.mMax.y - a.mMin.y;
@@ -561,7 +511,7 @@ void Game::ResolveWallCollisions(Actor* actor, BoxComponent* box)
 			float dy = Math::Abs(dy1) < Math::Abs(dy2) ? dy1 : dy2;
 			if (Math::NearZero(dx) || Math::NearZero(dy))
 			{
-				continue; // just touching
+				continue;
 			}
 			Vector3 pos = actor->GetPosition();
 			if (Math::Abs(dx) <= Math::Abs(dy))
@@ -607,7 +557,6 @@ void Game::OnEnemyKilled(EnemyActor* enemy)
 		mRoomAlive[room]--;
 		if (mRoomAlive[room] == 0 && mKills < mTotalEnemies)
 		{
-			// Reward clearing a room
 			std::string msg = mLevel->GetRooms()[room].mName + " " +
 				GetText("RoomCleared");
 			mHUD->ShowMessage(msg, Vector3(0.4f, 1.0f, 0.5f), 3.0f);
@@ -641,7 +590,6 @@ void Game::OnPlayerDied()
 	mVictory = false;
 	mEndTimer = 1.2f;
 	mHUD->ShowMessage(GetText("YouDied"), Vector3(1.0f, 0.2f, 0.2f), 3.0f);
-	// Drop into third person to see what happened
 	if (mPlayer)
 	{
 		mPlayer->GetCamera()->SetMode(PlayerCamera::EThirdPerson);
@@ -650,14 +598,11 @@ void Game::OnPlayerDied()
 
 void Game::UnloadData()
 {
-	// Delete actors
-	// Because ~Actor calls RemoveActor, have to use a different style loop
 	while (!mActors.empty())
 	{
 		delete mActors.back();
 	}
 
-	// Clear the UI stack
 	while (!mUIStack.empty())
 	{
 		delete mUIStack.back();
@@ -669,20 +614,17 @@ void Game::UnloadData()
 		mRenderer->UnloadData();
 	}
 
-	// Unload fonts
 	for (auto f : mFonts)
 	{
 		f.second->Unload();
 		delete f.second;
 	}
 
-	// Unload skeletons
 	for (auto s : mSkeletons)
 	{
 		delete s.second;
 	}
 
-	// Unload animations
 	for (auto a : mAnims)
 	{
 		delete a.second;
@@ -710,7 +652,6 @@ void Game::Shutdown()
 
 void Game::AddActor(Actor* actor)
 {
-	// If we're updating actors, need to add to pending
 	if (mUpdatingActors)
 	{
 		mPendingActors.emplace_back(actor);
@@ -723,20 +664,16 @@ void Game::AddActor(Actor* actor)
 
 void Game::RemoveActor(Actor* actor)
 {
-	// Is it in pending actors?
 	auto iter = std::find(mPendingActors.begin(), mPendingActors.end(), actor);
 	if (iter != mPendingActors.end())
 	{
-		// Swap to end of vector and pop off (avoid erase copies)
 		std::iter_swap(iter, mPendingActors.end() - 1);
 		mPendingActors.pop_back();
 	}
 
-	// Is it in actors?
 	iter = std::find(mActors.begin(), mActors.end(), actor);
 	if (iter != mActors.end())
 	{
-		// Swap to end of vector and pop off (avoid erase copies)
 		std::iter_swap(iter, mActors.end() - 1);
 		mActors.pop_back();
 	}
@@ -771,23 +708,18 @@ Font* Game::GetFont(const std::string& fileName)
 	}
 }
 
-
 void Game::LoadText(const std::string& fileName)
 {
-	// Clear the existing map, if already loaded
 	mText.clear();
-	// Try to open the file
 	std::ifstream file(fileName);
 	if (!file.is_open())
 	{
 		SDL_Log("Text file %s not found", fileName.c_str());
 		return;
 	}
-	// Read the entire file to a string stream
 	std::stringstream fileStream;
 	fileStream << file.rdbuf();
 	std::string contents = fileStream.str();
-	// Open this file in rapidJSON
 	rapidjson::StringStream jsonStr(contents.c_str());
 	rapidjson::Document doc;
 	doc.ParseStream(jsonStr);
@@ -796,14 +728,13 @@ void Game::LoadText(const std::string& fileName)
 		SDL_Log("Text file %s is not valid JSON", fileName.c_str());
 		return;
 	}
-	// Parse the text map
 	const rapidjson::Value& actions = doc["TextMap"];
 	for (rapidjson::Value::ConstMemberIterator itr = actions.MemberBegin();
 		itr != actions.MemberEnd(); ++itr)
 	{
 		if (itr->name.IsString() && itr->value.IsString())
 		{
-			mText.emplace(itr->name.GetString(), 
+			mText.emplace(itr->name.GetString(),
 				itr->value.GetString());
 		}
 	}
@@ -812,7 +743,6 @@ void Game::LoadText(const std::string& fileName)
 const std::string& Game::GetText(const std::string& key)
 {
 	static std::string errorMsg("**KEY NOT FOUND**");
-	// Find this text in the map, if it exists
 	auto iter = mText.find(key);
 	if (iter != mText.end())
 	{

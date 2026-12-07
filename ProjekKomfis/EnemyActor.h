@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Enemy: patrols its room, hunts and shoots the player on sight
-// ----------------------------------------------------------------
-
 #pragma once
 #include "Actor.h"
 
@@ -15,7 +11,6 @@ public:
 
 	void SetYaw(float yaw);
 	void TakeDamage(int amount);
-	// Start hunting towards a position where the player was seen
 	void Alert(const Vector3& lastSeenPos);
 
 	bool IsDead() const { return mHealth <= 0; }
@@ -23,9 +18,9 @@ public:
 private:
 	enum AIState
 	{
-		EIdle,    // standing around
-		EPatrol,  // walking to a random spot in its room
-		EHunt     // chasing / shooting the player
+		EIdle,
+		EPatrol,
+		EHunt
 	};
 
 	bool CanSeePlayer();

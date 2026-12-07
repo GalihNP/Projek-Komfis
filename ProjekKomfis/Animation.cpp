@@ -1,18 +1,9 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "Animation.h"
 #include "Skeleton.h"
 #include <fstream>
 #include <sstream>
 #include <rapidjson/document.h>
 #include <SDL/SDL_log.h>
-
 
 bool Animation::Load(const std::string& fileName)
 {
@@ -38,7 +29,6 @@ bool Animation::Load(const std::string& fileName)
 
 	int ver = doc["version"].GetInt();
 
-	// Check the metadata
 	if (ver != 1)
 	{
 		SDL_Log("Animation %s unknown format", fileName.c_str());
@@ -136,17 +126,12 @@ void Animation::GetGlobalPoseAtTime(std::vector<Matrix4>& outPoses, const Skelet
 		outPoses.resize(mNumBones);
 	}
 
-	// Figure out the current frame index and next frame
-	// (This assumes inTime is bounded by [0, AnimDuration]
 	size_t frame = static_cast<size_t>(inTime / mFrameDuration);
 	size_t nextFrame = frame + 1;
-	// Calculate fractional value between frame and next frame
 	float pct = inTime / mFrameDuration - frame;
 
-	// Setup the pose for the root
 	if (mTracks[0].size() > 0)
 	{
-		// Interpolate between the current frame's pose and the next frame
 		BoneTransform interp = BoneTransform::Interpolate(mTracks[0][frame],
 			mTracks[0][nextFrame], pct);
 		outPoses[0] = interp.ToMatrix();
@@ -157,10 +142,9 @@ void Animation::GetGlobalPoseAtTime(std::vector<Matrix4>& outPoses, const Skelet
 	}
 
 	const std::vector<Skeleton::Bone>& bones = inSkeleton->GetBones();
-	// Now setup the poses for the rest
 	for (size_t bone = 1; bone < mNumBones; bone++)
 	{
-		Matrix4 localMat; // (Defaults to identity)
+		Matrix4 localMat;
 		if (mTracks[bone].size() > 0)
 		{
 			BoneTransform interp = BoneTransform::Interpolate(mTracks[bone][frame],

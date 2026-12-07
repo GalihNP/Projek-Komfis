@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Mission complete / mission failed screen
-// ----------------------------------------------------------------
-
 #include "GameOverScreen.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -31,7 +27,6 @@ GameOverScreen::GameOverScreen(Game* game, bool victory)
 		SetTitle("DefeatTitle", Vector3(0.6f, 0.05f, 0.05f), 40);
 	}
 
-	// "Time 02:15   Kills 7 / 15"
 	int seconds = static_cast<int>(mGame->GetMissionTime());
 	char buf[128];
 	snprintf(buf, sizeof(buf), "%s %02d:%02d     %s %d / %d",

@@ -1,11 +1,3 @@
-// ----------------------------------------------------------------
-// From Game Programming in C++ by Sanjay Madhav
-// Copyright (C) 2017 Sanjay Madhav. All rights reserved.
-// 
-// Released under the BSD License
-// See LICENSE in root directory for full details.
-// ----------------------------------------------------------------
-
 #include "SoundEvent.h"
 #include "AudioSystem.h"
 #include <fmod_studio.hpp>
@@ -36,7 +28,7 @@ void SoundEvent::Restart()
 	}
 }
 
-void SoundEvent::Stop(bool allowFadeOut /* true */)
+void SoundEvent::Stop(bool allowFadeOut  )
 {
 	auto event = mSystem ? mSystem->GetEventInstance(mID) : nullptr;
 	if (event)
@@ -134,7 +126,6 @@ bool SoundEvent::Is3D() const
 	auto event = mSystem ? mSystem->GetEventInstance(mID) : nullptr;
 	if (event)
 	{
-		// Get the event description
 		FMOD::Studio::EventDescription* ed = nullptr;
 		event->getDescription(&ed);
 		if (ed)
@@ -149,8 +140,6 @@ namespace
 {
 	FMOD_VECTOR VecToFMOD(const Vector3& in)
 	{
-		// Convert from our coordinates (+x forward, +y right, +z up)
-		// to FMOD (+z forward, +x right, +y up)
 		FMOD_VECTOR v;
 		v.x = in.y;
 		v.y = in.z;
@@ -165,13 +154,9 @@ void SoundEvent::Set3DAttributes(const Matrix4& worldTrans)
 	if (event)
 	{
 		FMOD_3D_ATTRIBUTES attr;
-		// Set position, forward, up
 		attr.position = VecToFMOD(worldTrans.GetTranslation());
-		// In world transform, first row is forward
 		attr.forward = VecToFMOD(worldTrans.GetXAxis());
-		// Third row is up
 		attr.up = VecToFMOD(worldTrans.GetZAxis());
-		// Set velocity to zero (fix if using Doppler effect)
 		attr.velocity = { 0.0f, 0.0f, 0.0f };
 		event->set3DAttributes(&attr);
 	}

@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Bullets and debris
-// ----------------------------------------------------------------
-
 #include "ProjectileActor.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -50,7 +46,6 @@ void ProjectileActor::UpdateActor(float deltaTime)
 		return;
 	}
 
-	// Sweep the distance travelled this frame so fast bullets can't tunnel
 	Vector3 start = GetPosition();
 	Vector3 end = start + mDir * mSpeed * deltaTime;
 	PhysWorld::CollisionInfo info;
@@ -118,7 +113,6 @@ void DebrisActor::UpdateActor(float deltaTime)
 		mVelocity.z = 0.0f;
 	}
 	SetPosition(pos);
-	// Shrink away
 	SetScale(mStartScale * (mLifeSpan / mTotalLife));
 }
 

@@ -1,7 +1,3 @@
-// ----------------------------------------------------------------
-// Enemy AI
-// ----------------------------------------------------------------
-
 #include "EnemyActor.h"
 #include "Game.h"
 #include "Renderer.h"
@@ -24,9 +20,9 @@ namespace
 	const float cSightRange = 2600.0f;
 	const float cWalkSpeed = 170.0f;
 	const float cChaseSpeed = 330.0f;
-	const float cTurnSpeed = 6.0f;          // radians per second
-	const float cPreferredRange = 650.0f;   // stop approaching at this distance
-	const float cHuntMemory = 6.0f;         // seconds to keep searching
+	const float cTurnSpeed = 6.0f;
+	const float cPreferredRange = 650.0f;
+	const float cHuntMemory = 6.0f;
 	const Vector3 cBaseTint(1.25f, 0.45f, 0.45f);
 	const Vector3 cBaseGlow(0.06f, 0.0f, 0.0f);
 }
@@ -61,7 +57,6 @@ EnemyActor::EnemyActor(Game* game, int room)
 	mBox->SetShouldRotate(false);
 
 	mAudioComp = new AudioComponent(this);
-	// Shows up on the radar and turns the crosshair red
 	new TargetComponent(this);
 
 	mStateTimer = RandomRange(0.5f, 3.0f);
@@ -92,12 +87,10 @@ void EnemyActor::UpdateActor(float deltaTime)
 	Game* game = GetGame();
 	PlayerActor* player = game->GetPlayer();
 
-	// Hit flash
 	mFlashTimer -= deltaTime;
 	mMeshComp->SetEmissive(mFlashTimer > 0.0f ?
 		Vector3(0.7f, 0.7f, 0.7f) : cBaseGlow);
 
-	// Look for the player a few times per second (raycasts aren't free)
 	mSightTimer -= deltaTime;
 	if (mSightTimer <= 0.0f)
 	{
@@ -107,9 +100,7 @@ void EnemyActor::UpdateActor(float deltaTime)
 		{
 			if (mState != EHunt)
 			{
-				// Reaction time before the first shot
 				mFireTimer = RandomRange(0.5f, 1.0f);
-				// Wake up the rest of the room too
 				game->AlertRoom(mRoom, player->GetPosition());
 			}
 			Alert(player->GetPosition());
@@ -126,7 +117,7 @@ void EnemyActor::UpdateActor(float deltaTime)
 				true, mPatrolTarget))
 		{
 			mState = EPatrol;
-			mStateTimer = 6.0f; // give up if stuck behind something
+			mStateTimer = 6.0f;
 		}
 		break;
 	case EPatrol:
@@ -158,7 +149,6 @@ void EnemyActor::UpdateActor(float deltaTime)
 			if (mFireTimer <= 0.0f)
 			{
 				toPlayer.Normalize();
-				// Only shoot when roughly facing the player
 				if (Vector3::Dot(toPlayer, GetForward()) > 0.9f)
 				{
 					FireAtPlayer();
@@ -168,7 +158,6 @@ void EnemyActor::UpdateActor(float deltaTime)
 		}
 		else
 		{
-			// Go to where the player was last seen
 			TurnTowards(mLastSeenPos, deltaTime);
 			moved = MoveTowards(mLastSeenPos, cChaseSpeed, deltaTime);
 			mHuntTimer -= deltaTime;
@@ -199,8 +188,6 @@ bool EnemyActor::CanSeePlayer()
 		return false;
 	}
 
-	// Unalerted enemies only notice what's in front of them
-	// (unless the player is really close)
 	if (mState != EHunt && dist > 600.0f)
 	{
 		Vector3 flat(toPlayer.x, toPlayer.y, 0.0f);
@@ -211,7 +198,6 @@ bool EnemyActor::CanSeePlayer()
 		}
 	}
 
-	// Line of sight: first thing hit must be the player
 	PhysWorld::CollisionInfo info;
 	if (GetGame()->GetPhysWorld()->SegmentCast(LineSegment(eye, target), info, this))
 	{
@@ -240,7 +226,6 @@ void EnemyActor::TurnTowards(const Vector3& point, float deltaTime)
 	}
 	float wanted = Math::Atan2(to.y, to.x);
 	float diff = wanted - mYaw;
-	// Wrap to [-pi, pi]
 	while (diff > Math::Pi) { diff -= Math::TwoPi; }
 	while (diff < -Math::Pi) { diff += Math::TwoPi; }
 	float maxStep = cTurnSpeed * deltaTime;
@@ -304,7 +289,6 @@ void EnemyActor::FireAtPlayer()
 	Vector3 target = player->GetPosition() + Vector3::UnitZ * 110.0f;
 	Vector3 dir = target - muzzle;
 	dir.Normalize();
-	// A little inaccuracy so the player can dodge
 	dir.x += RandomRange(-0.04f, 0.04f);
 	dir.y += RandomRange(-0.04f, 0.04f);
 	dir.z += RandomRange(-0.02f, 0.02f);
@@ -324,7 +308,6 @@ void EnemyActor::TakeDamage(int amount)
 	PlayerActor* player = GetGame()->GetPlayer();
 	if (player)
 	{
-		// Getting shot always reveals where the player is
 		if (mState != EHunt)
 		{
 			mFireTimer = RandomRange(0.3f, 0.7f);
@@ -346,10 +329,6 @@ void EnemyActor::Die()
 	Game* game = GetGame();
 	DebrisActor::SpawnBurst(game, GetPosition() + Vector3::UnitZ * 110.0f,
 		Vector3(1.0f, 0.25f, 0.2f), 14, 450.0f, 0.35f);
-	// Death sound is the weapon (gunshot) sound. Played through the audio
-	// system, not mAudioComp, because the dead actor is deleted right away
-	// and its AudioComponent would cut the sound off. Placed at the listener
-	// so it is always audible, same as the player's own shot.
 	SoundEvent deathSound = game->GetAudioSystem()->PlayEvent("event:/Shot");
 	if (deathSound.Is3D() && game->GetPlayer())
 	{
