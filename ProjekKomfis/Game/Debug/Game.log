@@ -1,37 +1,4 @@
-﻿  Actor.cpp
-  AudioComponent.cpp
-  BallActor.cpp
-  BallMove.cpp
-  BoxComponent.cpp
-  CameraComponent.cpp
-  DialogBox.cpp
-  EnemyActor.cpp
-  FollowActor.cpp
-  Font.cpp
-  Game.cpp
-  GameOverScreen.cpp
-  HUD.cpp
-  Main.cpp
-  MeshComponent.cpp
-  PauseMenu.cpp
-  PlaneActor.cpp
-  PlayerActor.cpp
-  PlayerCamera.cpp
-  ProjectileActor.cpp
-  Generating Code...
-  Compiling...
-  Renderer.cpp
-  SkeletalMeshComponent.cpp
-  SpriteComponent.cpp
-  TargetActor.cpp
-  TargetComponent.cpp
-  UIScreen.cpp
-  WallActor.cpp
-  Generating Code...
-SOIL.lib(image_DXT.obj) : warning LNK4099: PDB '' was not found with 'SOIL.lib(image_DXT.obj)' or at ''; linking object as if no debug info
-SOIL.lib(image_helper.obj) : warning LNK4099: PDB 'vc120.pdb' was not found with 'SOIL.lib(image_helper.obj)' or at 'D:\KomfisProjek\ProjekKomfis\Debug\vc120.pdb'; linking object as if no debug info
-SOIL.lib(stb_image_aug.obj) : warning LNK4099: PDB 'vc120.pdb' was not found with 'SOIL.lib(stb_image_aug.obj)' or at 'D:\KomfisProjek\ProjekKomfis\Debug\vc120.pdb'; linking object as if no debug info
-  Game.vcxproj -> D:\KomfisProjek\ProjekKomfis\Debug\Game.exe
+﻿  Game.vcxproj -> D:\KomfisProjek\ProjekKomfis\Debug\Game.exe
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2.dll
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2_image.dll
   D:\KomfisProjek\ProjekKomfis\\..\external\SDL\lib\win\x86\SDL2_mixer.dll
