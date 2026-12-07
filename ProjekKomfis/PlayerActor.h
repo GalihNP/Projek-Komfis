@@ -5,6 +5,8 @@
 
 #pragma once
 #include "Actor.h"
+#include "SoundEvent.h"
+#include <vector>
 
 class PlayerActor : public Actor
 {
@@ -35,11 +37,15 @@ private:
 	Vector3 GetMuzzlePos() const;
 	void UpdateRifle();
 	void UpdateAnimation(bool moving);
+	// Keep shot sounds on the camera so they stay put relative to the
+	// listener while the player walks (instead of being left behind)
+	void UpdateShotSounds();
 
 	class SkeletalMeshComponent* mMeshComp;
 	class PlayerCamera* mCamera;
 	class BoxComponent* mBox;
 	class AudioComponent* mAudioComp;
+	std::vector<SoundEvent> mShotSounds;
 	// First-person weapon model
 	class Actor* mRifle;
 	class MeshComponent* mRifleMesh;

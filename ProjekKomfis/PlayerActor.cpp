@@ -148,6 +148,7 @@ void PlayerActor::UpdateActor(float deltaTime)
 	mCamera->UpdateView(deltaTime);
 	mMeshComp->SetVisible(!mCamera->IsTooCloseToOwner());
 	UpdateRifle();
+	UpdateShotSounds();
 
 	// Hurt flash on the character model
 	mMeshComp->SetEmissive(mHurtTimer > 0.0f ?
@@ -254,6 +255,26 @@ void PlayerActor::Fire()
 	if (shotSound.Is3D())
 	{
 		shotSound.Set3DAttributes(Matrix4::CreateTranslation(mCamera->GetCameraPos()));
+		// Keep following the camera until the sound finishes
+		mShotSounds.push_back(shotSound);
+	}
+}
+
+void PlayerActor::UpdateShotSounds()
+{
+	Matrix4 listenerPos = Matrix4::CreateTranslation(mCamera->GetCameraPos());
+	auto iter = mShotSounds.begin();
+	while (iter != mShotSounds.end())
+	{
+		if (iter->IsValid())
+		{
+			iter->Set3DAttributes(listenerPos);
+			++iter;
+		}
+		else
+		{
+			iter = mShotSounds.erase(iter);
+		}
 	}
 }
 
